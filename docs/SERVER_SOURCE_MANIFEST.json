@@ -1,0 +1,86 @@
+[
+  {
+    "server_file": "tasks.py",
+    "server_sha256": "1591eb5251fb28350751d5ff3540a9bca05007fd8cc8555fc68018c0064d317f",
+    "release_file": "ultralytics/nn/tasks.py",
+    "release_sha256": "6ba4fcaf669ba8fd39875f98fd05c473156535850fcf229c679b4da36cef3127",
+    "byte_identical": false
+  },
+  {
+    "server_file": "trainer.py",
+    "server_sha256": "4c29ffc73406debe97159a779421a197d9ac2cb0124b6bcaf93fcee83a9d57c6",
+    "release_file": "ultralytics/engine/trainer.py",
+    "release_sha256": "4c29ffc73406debe97159a779421a197d9ac2cb0124b6bcaf93fcee83a9d57c6",
+    "byte_identical": true
+  },
+  {
+    "server_file": "train_backboneBFSA_FR_neck_public.py",
+    "server_sha256": "0cb6cdaf2126c7e34f64d3931b7435fa2f6429b78b5e795ef3a9492a5d357e5b",
+    "release_file": "bfrnet/trainer.py",
+    "release_sha256": "362fbcde7974bc80ae152e48c6b256cdda9cc3075470067523b6f71e1ab61897",
+    "byte_identical": false
+  },
+  {
+    "server_file": "yolo12_backboneBFSA_FR_neck.yaml",
+    "server_sha256": "edf70be5673d2a24cd7f4301353763c237c1fe8e85d0a50912a6cf06635abec8",
+    "release_file": "configs/yolo12n_bfr.yaml",
+    "release_sha256": "d321fbc507b9ac83e1a1234d8234192c07e22eee1a544fa627bd28ede09b31ee",
+    "byte_identical": false
+  },
+  {
+    "server_file": "cfg/default.yaml",
+    "server_sha256": "1b947036160019e062f1436b5675deb6cc26b7f20743e3011e81e0349d30591d",
+    "release_file": "ultralytics/cfg/default.yaml",
+    "release_sha256": "7e59a14646a7b0815e095a7749b464d05d1d7e89f0827d62a8658f4357510d0b",
+    "byte_identical": false
+  },
+  {
+    "server_file": "cfg/__init__.py",
+    "server_sha256": "cefc29b98361918e21e8af383b6f414f010af98e9f776f6bbecdc524b80d15e1",
+    "release_file": "ultralytics/cfg/__init__.py",
+    "release_sha256": "cefc29b98361918e21e8af383b6f414f010af98e9f776f6bbecdc524b80d15e1",
+    "byte_identical": true
+  },
+  {
+    "server_file": "modules/block.py",
+    "server_sha256": "f14d75a07df3aee957c40bce56e34afe4640b03bf924701a1ee854c443317a23",
+    "release_file": "ultralytics/nn/modules/block.py",
+    "release_sha256": "2e07d70d647ebefee1c271004de66c0daa73a418c9c7678e0de696a30744f429",
+    "byte_identical": false
+  },
+  {
+    "server_file": "modules/conv.py",
+    "server_sha256": "53a3f566ecd09887f4f67a0ac29eeccae5a7f8cf7c4e5cb6c0c58eb034f790e2",
+    "release_file": "ultralytics/nn/modules/conv.py",
+    "release_sha256": "53a3f566ecd09887f4f67a0ac29eeccae5a7f8cf7c4e5cb6c0c58eb034f790e2",
+    "byte_identical": true
+  },
+  {
+    "server_file": "modules/head.py",
+    "server_sha256": "59cc8164b738aa699e849aac7798f3c179a0bb55cdd5ba8be0994a0e6db3dd5c",
+    "release_file": "ultralytics/nn/modules/head.py",
+    "release_sha256": "4cab9493445c824bbca536ca2d856860512ddaf03b44a5371972d6a0cacd0695",
+    "byte_identical": false
+  },
+  {
+    "server_file": "modules/__init__.py",
+    "server_sha256": "810e5141c9a56d6fcdbf246bfd81b791fc797cfaf35124584d4097265b8893d6",
+    "release_file": "ultralytics/nn/modules/__init__.py",
+    "release_sha256": "7864118cf6f14bf149ec8fe65561afb51b87376f82d9bc3467c69a9bfdd77ab8",
+    "byte_identical": false
+  },
+  {
+    "server_file": "utils/loss.py",
+    "server_sha256": "04b70b8dd75c4f791925beb54f45948201f0e0aeee70ed567401470f515b3a84",
+    "release_file": "ultralytics/utils/loss.py",
+    "release_sha256": "625ca66efbc4a38d428bc9066cf8d6b41393a77afc8880d3a53f280fc4bb5956",
+    "byte_identical": false
+  },
+  {
+    "server_file": "utils/patches.py",
+    "server_sha256": "d3ed86e235c220f9cca2795fb7e70f7237c570e5d04ba383c140cd5306a77e0e",
+    "release_file": "ultralytics/utils/patches.py",
+    "release_sha256": "d3ed86e235c220f9cca2795fb7e70f7237c570e5d04ba383c140cd5306a77e0e",
+    "byte_identical": true
+  }
+]

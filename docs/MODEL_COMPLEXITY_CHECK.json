@@ -1,0 +1,38 @@
+{
+  "6": {
+    "baseline": {
+      "fused_parameters": 2557898,
+      "GFLOPs": 6.325248
+    },
+    "bfsa": {
+      "fused_parameters": 2574502,
+      "GFLOPs": 6.6371968
+    },
+    "far": {
+      "fused_parameters": 2574346,
+      "GFLOPs": 6.325248
+    },
+    "bfr": {
+      "fused_parameters": 2590950,
+      "GFLOPs": 6.6371968
+    }
+  },
+  "3": {
+    "baseline": {
+      "fused_parameters": 2557313,
+      "GFLOPs": 6.3220224
+    },
+    "bfsa": {
+      "fused_parameters": 2573917,
+      "GFLOPs": 6.6339711999999995
+    },
+    "far": {
+      "fused_parameters": 2573761,
+      "GFLOPs": 6.3220224
+    },
+    "bfr": {
+      "fused_parameters": 2590365,
+      "GFLOPs": 6.6339711999999995
+    }
+  }
+}
